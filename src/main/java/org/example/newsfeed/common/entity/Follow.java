@@ -27,6 +27,7 @@ public class Follow {
         this.from = from;
     }
 
+
     public static Follow from(User followedUser, User followingUser) {
         return new Follow(followedUser, followingUser);
     }
